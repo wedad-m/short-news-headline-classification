@@ -83,7 +83,7 @@ For both methods, `C` was chosen from {0.5, 1.0} by **development-set macro F1**
 
 The notebook was developed and tested in **Google Colab**.
 
-1. Open `short_news_headline_classification.ipynb` in Google Colab.
+1. Open `Group2_NLP_News_ClassificationFWO_2.ipynb` in Google Colab.
 2. Select **Runtime → Run all**. A GPU (T4) speeds up embedding but is not required.
 3. The AG News data and the MiniLM model download automatically; no manual files are needed.
 
@@ -91,7 +91,7 @@ To run locally instead:
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook short_news_headline_classification.ipynb
+jupyter notebook Group2_NLP_News_ClassificationFWO_2.ipynb
 ```
 
 ### Try it
@@ -110,7 +110,7 @@ Use `method=1` for TF-IDF or `method=2` for MiniLM.
 ## Repository Structure
 
 ```
-├── short_news_headline_classification.ipynb   # main notebook (Setup, Data, Methods, Results, Try it, Sources)
+├── Group2_NLP_News_ClassificationFWO_2.ipynb   # main notebook (Setup, Data, Methods, Results, Try it, Sources)
 ├── requirements.txt                           # package versions
 └── README.md
 ```
